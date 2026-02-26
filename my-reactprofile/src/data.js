@@ -129,8 +129,8 @@ export const PROJECTS = [
     tags: ["HTML", "CSS", "JavaScript"],
     year: "2025",
     image: "/projects/firstpro.jpg",
-    demo: "#",
-    github: "#",
+    demo: "https://yolandamuchineripi.sigmasystems.co.zw/Projects/My%20Personal%20Project",
+    github: "https://github.com/YolaKim/Personal-pro",
   },
   {
     title: "My First React App",
@@ -138,9 +138,9 @@ export const PROJECTS = [
     desc: "The first web application I built using React, demonstrating component-based architecture.",
     tags: ["React", "JavaScript", "CSS"],
     year: "2025",
-    image: "projects/firstapp.jpg",
-    demo: "#",
-    github: "#",
+    image: "/projects/firstapp.jpg",
+    demo: "https://steady-fox-30bfd0.netlify.app/",
+    github: "https://github.com/YolaKim/financial-tracker",
   },
   {
     title: "The Box",
